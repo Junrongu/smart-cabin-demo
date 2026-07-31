@@ -6,7 +6,7 @@
 
 ## 在线演示
 
-访问: [https://junrong-lu.github.io/smart-cabin-demo/](https://junrong-lu.github.io/smart-cabin-demo/)
+访问: [[https://junrong-lu.github.io/smart-cabin-demo/](https://junrongu.github.io/smart-cabin-demo/)]
 
 ## 核心功能
 
